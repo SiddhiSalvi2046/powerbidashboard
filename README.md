@@ -6,7 +6,7 @@ Identify high-risk customer segments
 Provide actionable insights for business decision-making
 Database information:
 Source: Telecom customer dataset
-Format: CSV
+Format: CSV       
 Key fields: Customer ID, Tenure, Contract , Monthly Charges, Churn Status
 Dashboard Features:
 KPI cards showing total customers, churn rate, and retained customers
